@@ -154,14 +154,15 @@ $(".element2").on("click", function () {
 $(btnNext).on("click", function () {
   if ($(".enter").val() !== "" && currentIndex < shuffled.length - 1) {
     currentIndex++;
-    $(".element2").text(shuffled[currentIndex].name);
+    $(".element2").text(shuffled[currentIndex].name2);
     $("#pagesCount").text(currentIndex + 1); 
   }
 });
 $(btnPrev).on("click", function () {
   if (currentIndex > 0) {
     currentIndex--;
-    $(".element2").text(shuffled[currentIndex].name);
+    $(".element2").text(shuffled[currentIndex].name2);
     $("#pagesCount").text(currentIndex + 1);
   }
 });
+
